@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harpoon Capstan</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>HARPOON CAPSTAN</h1>
+        <p>A Rhythm and Symmetry Adventure</p>
+    </header>
+
+    <main>
+        <div class="game-container">
+            <canvas id="gameCanvas" width="960" height="600"></canvas>
+        </div>
+
+        <div class="instructions">
+            <h2>HOW TO PLAY</h2>
+            <p>Move: A / D or Arrow Keys</p>
+            <p>Jump: SPACE</p>
+            <p>Activate Symmetry Shard: E</p>
+            <p>Restart: R</p>
+        </div>
+    </main>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
